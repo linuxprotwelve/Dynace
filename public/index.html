@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynace Global Direct</title>
+
+<style> #loading-screen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+    overflow:hidden;
+}
+
+#loading-screen::before{
+    content:"";
+    position:absolute;
+    width:250%;
+    height:250%;
+    background:
+    radial-gradient(circle,#00ffcc 3%,transparent 8%),
+    radial-gradient(circle,#0066ff 3%,transparent 8%),
+    radial-gradient(circle,#ff00ff 3%,transparent 8%),
+    radial-gradient(circle,#00ff00 3%,transparent 8%);
+    background-size:180px 180px;
+    animation:spinbg 8s linear infinite;
+    opacity:.35;
+}
+
+#loading-screen h1{
+    color:white;
+    font-size:40px;
+    z-index:2;
+    animation:flash .8s infinite alternate;
+}
+
+#loading-screen p{
+    color:white;
+    z-index:2;
+}
+
+.loader{
+    width:250px;
+    height:10px;
+    background:#222;
+    margin:20px 0;
+    border-radius:10px;
+    overflow:hidden;
+    z-index:2;
+}
+
+.bar{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#00ffcc,#00aaff,#00ff66);
+    animation:load 3.8s linear forwards;
+}
+
+@keyframes load{
+    from{width:0;}
+    to{width:100%;}
+}
+
+@keyframes flash{
+    from{opacity:.5;}
+    to{opacity:1;}
+}
+
+@keyframes spinbg{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#eef2f7;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(90deg,#0a3d91,#1e90ff);
+    color:white;
+    padding:30px 15px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:22px;
+}
+
+header p{
+    font-size:14px;
+    margin-top:10px;
+    line-height:1.6;
+}
+
+/* BUTTONS */
+.btn{
+    display:inline-block;
+    padding:12px 16px;
+    margin:6px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{ transform:scale(1.05); }
+
+.green{background:#25D366;color:white;}
+.blue{background:#1e90ff;color:white;}
+
+/* CONTAINER */
+.container{
+    padding:15px;
+}
+
+/* HYPE TEXT */
+.hype{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    border-left:6px solid #1e90ff;
+}
+
+/* TABLE */
+.table-card{
+    background:white;
+    padding:15px;
+    margin-top:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+th{
+    background: linear-gradient(90deg,#0a3d91,#25D366);
+    color:white;
+    padding:10px;
+    text-align:center;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f1f7ff;
+}
+
+.price{
+    font-weight:bold;
+    color:#0a3d91;
+}
+
+/* LOCATION */
+.location{
+    margin-top:15px;
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+    
+</div>
+
+<header>
+<h1>Answer Matambanadzo | Dynace Global Partner</h1>
+
+<p>
+Professional wellness & income growth platform.<br>
+Build health. Build income. Build freedom.<br><br>
+Join a system that rewards effort and changes lives.
+</p>
+
+<a class="btn green" href="https://wa.me/263780810765">Our Products</a>
+<a class="btn blue" href="https://m.dynaceglobal.com/sirmoyo">Dynace Global Direct</a>
+</header>
+
+<div class="container">
+
+<!-- HYPE SECTION -->
+<div class="hype">
+<h3>💎 Why Dynace Global?</h3>
+<p>
+This is not just products — it is a <b>business opportunity system</b>.<br>
+You earn while helping people improve health and lifestyle.<br><br>
+Start small. Grow big. Build income step by step.
+</p>
+</div>
+
+<!-- PRODUCT TABLE -->
+<div class="table-card">
+
+<h2>📦 Dynace Global Product Packages</h2>
+
+<table>
+
+<tr>
+<th>Package</th>
+<th>Contents</th>
+<th>Price (USD)</th>
+<th>Order</th>
+</tr>
+
+<tr>
+<td>💎 Platinum Dynace Product</td>
+<td>22 Packs</td>
+<td class="price">$145</td>
+<td>
+<button onclick="addToCart('Platinum Dynace Product',145)">
+🛒 Add to Cart
+</button>
+</td>
+</tr>
+
+<tr>
+<td>🔥 Elite Product</td>
+<td>12 Packs</td>
+<td class="price">$670</td>
+<td>
+<button onclick="addToCart('Elite Product',670)">
+🛒 Add to Cart
+</button>
+</td>
+</tr>
+
+<tr>
+<td>⭐ Premium Product</td>
+<td>3 Packs</td>
+<td class="price">$175</td>
+<td>
+<button onclick="addToCart('Premium Product',175)">
+🛒 Add to Cart
+</button>
+</td>
+</tr>
+
+<tr>
+<td>🌱 Basic Product</td>
+<td>1 Pack</td>
+<td class="price">$65</td>
+<td>
+<button onclick="addToCart('Basic Product',65)">
+🛒 Add to Cart
+</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+</table>
+</div>
+
+<!-- LOCATION -->
+<div class="location">
+<h2>📍 Location</h2>
+<p>Karigamombe Centre, 8th Floor, Corner Julius Nyerere & Kwame Nkrumah</p>
+
+<a class="btn blue" target="_blank"
+href="https://www.google.com/maps?q=Karigamombe+Centre+8th+Floor+Corner+Julius+Nyerere+Kwame+Nkrumah">
+View on Google Maps
+</a>
+</div>
+
+</div>
+
+</body>
+</html>
+<!-- FLOATING CART BUTTON -->
+<div class="cart-btn" onclick="toggleCart()">
+🛒 Cart (<span id="count">0</span>)
+</div>
+
+<!-- CART POPUP -->
+<div id="cartBox" style="display:none; position:fixed; right:15px; bottom:70px; width:300px; background:white; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.25); overflow:hidden;">
+
+<div style="background:#0a3d91;color:white;padding:10px;">
+<b>Your Cart</b>
+<span style="float:right;cursor:pointer" onclick="toggleCart()">✖</span>
+</div>
+
+<div id="cartItems" style="padding:10px; max-height:250px; overflow:auto;">
+Empty cart
+</div>
+
+</div>
+
+<style>
+.cart-btn{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    background:#0a3d91;
+    color:white;
+    padding:12px 14px;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+<script>
+
+let cart = [];
+
+function addToCart(name, price){
+
+    let found = cart.find(item => item.name === name);
+
+    if(found){
+        found.qty += 1;
+    } else {
+        cart.push({name:name, price:price, qty:1});
+    }
+
+    updateCart();
+}
+
+function updateCart(){
+    document.getElementById("count").innerText =
+        cart.reduce((sum,item)=>sum + item.qty,0);
+
+    renderCart();
+}
+
+function toggleCart(){
+    let box = document.getElementById("cartBox");
+    box.style.display = box.style.display === "block" ? "none" : "block";
+    renderCart();
+}
+
+function renderCart(){
+
+    let box = document.getElementById("cartItems");
+
+    if(cart.length === 0){
+        box.innerHTML = "Cart is empty";
+        return;
+    }
+
+    let html = "";
+
+    cart.forEach((item,index)=>{
+        html += `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;border-bottom:1px solid #eee;padding-bottom:5px;">
+            <div>
+                <b>${item.name}</b><br>
+                $${item.price} x ${item.qty}
+            </div>
+
+            <button onclick="removeItem(${index})" style="background:red;color:white;border:none;padding:5px 8px;border-radius:5px;">
+                X
+            </button>
+        </div>`;
+    });
+
+    box.innerHTML = html;
+}
+
+function removeItem(index){
+
+    cart.splice(index,1);
+    updateCart();
+}
+
+</script>
+<!-- CHECKOUT ACTIONS INSIDE CART -->
+<div style="padding:10px;border-top:1px solid #ddd;">
+
+<button onclick="sendEmail()" style="width:100%;padding:10px;margin-bottom:5px;background:#25D366;color:white;border:none;border-radius:6px;font-weight:bold;">
+Send Order via Email
+</button>
+
+<button onclick="sendWhatsApp()" style="width:100%;padding:10px;background:#1e90ff;color:white;border:none;border-radius:6px;font-weight:bold;">
+Send Order via WhatsApp
+</button>
+
+</div>
+
+<!-- FOOTER -->
+<footer style="text-align:center;padding:40px;margin-top:20px;background:#0a3d91;color:white;">
+    <p>© 2026 Linuxpro12services | All Rights Reserved</p>
+
+    <a href="https://Linuxpro12services.web.app" style="color:red;font-weight:bold;text-decoration:none;">
+        
+<button onclick="LINUXPRO12SERVICES"style="width:100%;padding:15px;background:green;color:black;border:none;border-radius:6px;font-weight:bold;">
+        LINUXPRO12SERVICES
+        <a href="https://Linuxpro12services"style="color:green;front-weight:bold";>
+</footer>
+
+<script>
+
+/* EMAIL ORDER */
+function sendEmail(){
+
+    if(cart.length === 0){
+        alert("Cart is empty!");
+        return;
+    }
+
+    let msg = "DYANCE GLOBAL ORDER:%0A%0A";
+
+    cart.forEach((item,i)=>{
+        msg += (i+1)+". "+item.name+" x"+item.qty+" - $"+item.price+" each%0A";
+    });
+
+    let total = cart.reduce((sum,i)=> sum + (i.price*i.qty),0);
+
+    msg += "%0A TOTAL: $"+total;
+
+    window.location.href =
+    "mailto:answermatambanadzo@gmail.com?subject=New Dynace Order&body="+msg;
+}
+
+/* WHATSAPP ORDER */
+function sendWhatsApp(){
+
+    if(cart.length === 0){
+        alert("Cart is empty!");
+        return;
+    }
+
+    let msg = "Hello, I want to place an order:%0A%0A";
+
+    cart.forEach((item,i)=>{
+        msg += (i+1)+". "+item.name+" x"+item.qty+" - $"+item.price+"%0A";
+    });
+
+    let total = cart.reduce((sum,i)=> sum + (i.price*i.qty),0);
+
+    msg += "%0A TOTAL: $"+total;
+
+    let url = "https://wa.me/263780810765?text=" + encodeURIComponent(msg);
+
+    window.open(url,"_blank");
+}
+
+<script>
+</script>
+</body>

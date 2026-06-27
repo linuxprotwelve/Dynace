@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynace Global Direct</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100vw;
+    height:100vh;
+    background:#000;
+    font-family:Arial,Helvetica,sans-serif;
+    position:relative;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    width:250%;
+    height:250%;
+    background:
+        radial-gradient(circle,#00ff66 3%,transparent 8%),
+        radial-gradient(circle,#00ccff 3%,transparent 8%),
+        radial-gradient(circle,#00ffcc 3%,transparent 8%);
+    background-size:180px 180px;
+    animation:rotateBg 8s linear infinite;
+    opacity:.3;
+}
+
+.logo{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.logo h1{
+    color:#00ff66;
+    font-size:42px;
+    text-shadow:
+        0 0 10px #00ff66,
+        0 0 20px #00ff66,
+        0 0 40px #00ff66;
+    animation:glow .8s infinite alternate;
+}
+
+.logo p{
+    color:#fff;
+    margin-top:18px;
+    font-size:18px;
+}
+
+.loader{
+    width:280px;
+    height:10px;
+    background:#222;
+    border-radius:10px;
+    overflow:hidden;
+    margin:30px auto;
+}
+
+.bar{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#00ff66,#00ccff,#00ff66);
+    animation:loading 3.8s linear forwards;
+}
+
+@keyframes loading{
+    from{width:0;}
+    to{width:100%;}
+}
+
+@keyframes glow{
+    from{
+        opacity:.7;
+        transform:scale(1);
+    }
+    to{
+        opacity:1;
+        transform:scale(1.05);
+    }
+}
+
+@keyframes rotateBg{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo">
+    <h1>LinuxPro12</h1>
+    <p>Dynace Global Direct</p>
+
+    <div class="loader">
+        <div class="bar"></div>
+    </div>
+
+    <p>Loading Application...</p>
+</div>
+
+<script>
+setTimeout(function () {
+    window.location.href = "index.html";
+}, 3800);
+</script>
+
+</body>
+</html>

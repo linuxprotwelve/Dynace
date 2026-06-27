@@ -1,0 +1,29 @@
+{
+  "name": "dynace-direct",
+  "version": "1.0.0",
+  "description": "Official Dynace Direct website for product orders and customer services.",
+  "private": true,
+  "homepage": "index.html",
+  "author": "Dynace Direct",
+  "license": "MIT",
+  "scripts": {
+    "start": "http-server . -p 8080",
+    "dev": "live-server .",
+    "build": "echo \"Static website - no build required\""
+  },
+  "keywords": [
+    "dynace",
+    "dynace-direct",
+    "business",
+    "shopping",
+    "orders",
+    "ecommerce",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
